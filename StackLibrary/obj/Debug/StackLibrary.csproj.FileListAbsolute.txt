@@ -1,0 +1,6 @@
+D:\secondLab\StackLibrary\bin\Debug\StackLibrary.dll
+D:\secondLab\StackLibrary\bin\Debug\StackLibrary.pdb
+D:\secondLab\StackLibrary\obj\Debug\StackLibrary.csproj.AssemblyReference.cache
+D:\secondLab\StackLibrary\obj\Debug\StackLibrary.csproj.CoreCompileInputs.cache
+D:\secondLab\StackLibrary\obj\Debug\StackLibrary.dll
+D:\secondLab\StackLibrary\obj\Debug\StackLibrary.pdb
